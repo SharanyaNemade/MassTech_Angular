@@ -1,0 +1,52 @@
+<p>second works!</p>
+
+
+<img [src]="myimg" alt="">
+
+<h1 [style.color]="col">Single Styles</h1>
+
+<h1 [style]="cols">Multiple Styles</h1>
+
+<h1 [style.color]="col">Single Class</h1>
+
+<h1 [style.color]="col">Multiple Class</h1>
+
+
+<!-- <input type="text" #col> -->
+ <input type="color" #col>
+<input type="submit" (click)="TestFun(col.value)">
+
+{{data}}
+<h1 [style.color] = "data">Masstech</h1>
+
+
+<h1 [style.color]="tcol">2 Way Data Binding</h1>
+
+<input type="text" [(ngModel)] = "tcol">
+
+Your selected Color {{tcol}}  <br><br>
+
+
+
+
+                        <!-- 31/3/2023 -->
+
+
+
+<input type="number" [(ngModel)] = "num1"><br>
+<input type="number" [(ngModel)] = "num2"><br>
+
+
+<select [(ngModel)]="choice">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+</select>
+
+<br><br>
+
+<button (click)="calculate()">Calculate</button>
+
+<h3>Result: {{result}}</h3>
+
