@@ -20,6 +20,10 @@
     "@angular/platform-server": "^21.2.0",
     "@angular/router": "^21.2.0",
     "@angular/ssr": "^21.2.4",
+<<<<<<< HEAD
+=======
+    "bootstrap": "^5.3.8",
+>>>>>>> 4f2996e548b3b345959910bd42e4c4202f4b1770
     "express": "^5.1.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
@@ -35,4 +39,8 @@
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 4f2996e548b3b345959910bd42e4c4202f4b1770

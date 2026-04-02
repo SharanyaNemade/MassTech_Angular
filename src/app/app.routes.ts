@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { First } from './first/first';
 import { Second } from './second/second';
 import { Pnf } from './pnf/pnf';
+<<<<<<< HEAD
 import { Third } from './third/third';
 import { Pipes } from './pipes/pipes';
 import { Form1 } from './form1/form1';
@@ -19,4 +20,12 @@ export const routes: Routes = [
   {path:'form2',component:Form2},
   {path:'api',component:Apitest},
   {path:'**',component:Pnf},
+=======
+
+export const routes: Routes = [
+    {path:'', redirectTo:'/first', pathMatch:'full'},
+    {path:'first', component:First},
+    {path:'second', component:Second},
+    {path:'**', component:Pnf}
+>>>>>>> 4f2996e548b3b345959910bd42e4c4202f4b1770
 ];
